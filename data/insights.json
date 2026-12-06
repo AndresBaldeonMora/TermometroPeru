@@ -1,0 +1,35 @@
+[
+ {
+  "id": "ipc_var",
+  "headline": true,
+  "text": {
+   "es": "La inflación a 12 meses cerró octubre de 2026 en 5.3 %, por encima del rango meta desde marzo de 2026",
+   "en": "12-month inflation ended October 2026 at 5.3%, above the target range since March 2026"
+  },
+  "notes": [
+   {
+    "date": "2022-06",
+    "text": {
+     "es": "Máximo desde 2010: 8.8 % a 12 meses",
+     "en": "High since 2010: 8.8% over 12 months"
+    }
+   },
+   {
+    "date": "2024-04",
+    "text": {
+     "es": "Vuelve al rango de 1 % a 3 %",
+     "en": "Back within 1–3%"
+    }
+   },
+   {
+    "date": "2026-03",
+    "text": {
+     "es": "Sale del rango meta (3.8 %)",
+     "en": "Leaves the target range (3.8%)"
+    }
+   }
+  ],
+  "highlight_from": "2021-06",
+  "highlight_to": "2024-03"
+ }
+]

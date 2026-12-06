@@ -1,0 +1,173 @@
+{
+ "updated": "2026-12-03",
+ "source": "BCRPData",
+ "source_url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/",
+ "start": "2010-01",
+ "indicators": [
+  {
+   "id": "ipc_var",
+   "name": "Inflación mensual (IPC Lima Metropolitana)",
+   "short": "IPC",
+   "unit": "% mensual",
+   "frequency": "monthly",
+   "bcrp_code": "PN01271PM",
+   "bcrp_title": "Índice de precios Lima Metropolitana (var% mensual) - IPC",
+   "first": "2010-01",
+   "last": "2026-10",
+   "group": "Precios",
+   "decimals": 2,
+   "kind": "pct_monthly",
+   "aggregation": {
+    "es": "Serie mensual del BCRP: variación porcentual del índice de precios.",
+    "en": "Monthly BCRP series: percentage change of the price index."
+   },
+   "conversion": null,
+   "quality": {
+    "raw_points": 202,
+    "points": 202,
+    "no_data": 0,
+    "duplicates": 0,
+    "conflicting_duplicates": [],
+    "out_of_range": []
+   }
+  },
+  {
+   "id": "tc",
+   "name": "Tipo de cambio interbancario venta",
+   "short": "Tipo de cambio",
+   "unit": "S/ por US$",
+   "frequency": "monthly",
+   "bcrp_code": "PN01206PM",
+   "bcrp_title": "Tipo de cambio - promedio del periodo (S/ por US$) - Interbancario - Venta",
+   "first": "2010-01",
+   "last": "2026-10",
+   "group": "Cambio",
+   "decimals": 3,
+   "kind": "level",
+   "aggregation": {
+    "es": "Promedio del mes, no el valor de cierre.",
+    "en": "Monthly average, not the month-end value."
+   },
+   "conversion": null,
+   "quality": {
+    "raw_points": 202,
+    "points": 202,
+    "no_data": 0,
+    "duplicates": 0,
+    "conflicting_duplicates": [],
+    "out_of_range": []
+   }
+  },
+  {
+   "id": "tasa_ref",
+   "name": "Tasa de referencia del BCRP",
+   "short": "Tasa de referencia",
+   "unit": "%",
+   "frequency": "monthly",
+   "bcrp_code": "PD04722MM",
+   "bcrp_title": "Tasas de interés del Banco Central de Reserva - Tasa de Referencia de la Política Monetaria",
+   "first": "2010-01",
+   "last": "2026-10",
+   "group": "Dinero",
+   "decimals": 2,
+   "kind": "rate",
+   "aggregation": {
+    "es": "Serie mensual publicada por el BCRP.",
+    "en": "Monthly series published by the BCRP."
+   },
+   "conversion": null,
+   "quality": {
+    "raw_points": 202,
+    "points": 202,
+    "no_data": 0,
+    "duplicates": 0,
+    "conflicting_duplicates": [],
+    "out_of_range": []
+   }
+  },
+  {
+   "id": "rin",
+   "name": "Reservas internacionales netas",
+   "short": "Reservas internacionales netas",
+   "unit": "millones de US$",
+   "frequency": "monthly",
+   "bcrp_code": "PN00027MM",
+   "bcrp_title": "Cuentas monetarias del Banco Central de Reserva del Perú - Reservas Internacionales Netas (millones US$)",
+   "first": "2010-01",
+   "last": "2026-10",
+   "group": "Externo",
+   "decimals": 0,
+   "kind": "level",
+   "aggregation": {
+    "es": "Serie mensual publicada por el BCRP.",
+    "en": "Monthly series published by the BCRP."
+   },
+   "conversion": null,
+   "quality": {
+    "raw_points": 202,
+    "points": 202,
+    "no_data": 0,
+    "duplicates": 0,
+    "conflicting_duplicates": [],
+    "out_of_range": []
+   }
+  },
+  {
+   "id": "expo",
+   "name": "Exportaciones totales",
+   "short": "Exportaciones",
+   "unit": "millones de US$",
+   "frequency": "monthly",
+   "bcrp_code": "PN38714BM",
+   "bcrp_title": "Balanza comercial - valores FOB (millones US$) - Exportaciones",
+   "first": "2010-01",
+   "last": "2026-09",
+   "group": "Externo",
+   "decimals": 0,
+   "kind": "level",
+   "aggregation": {
+    "es": "Valor FOB mensual de la balanza comercial.",
+    "en": "Monthly FOB value from the trade balance."
+   },
+   "conversion": null,
+   "quality": {
+    "raw_points": 201,
+    "points": 201,
+    "no_data": 0,
+    "duplicates": 0,
+    "conflicting_duplicates": [],
+    "out_of_range": []
+   }
+  },
+  {
+   "id": "cobre",
+   "name": "Precio internacional del cobre",
+   "short": "Cobre",
+   "unit": "US$ por libra",
+   "frequency": "monthly",
+   "bcrp_code": "PN01652XM",
+   "bcrp_title": "Cotizaciones de productos (promedio del periodo) - Cobre - LME (¢US$ por libras)",
+   "first": "2010-01",
+   "last": "2026-10",
+   "group": "Externo",
+   "decimals": 2,
+   "kind": "level",
+   "aggregation": {
+    "es": "Promedio del mes de la cotización LME.",
+    "en": "Monthly average of the LME quote."
+   },
+   "conversion": {
+    "es": "El BCRP publica centavos de US$ por libra; se divide entre 100.",
+    "en": "The BCRP publishes US cents per pound; divided by 100."
+   },
+   "quality": {
+    "raw_points": 202,
+    "points": 202,
+    "no_data": 0,
+    "duplicates": 0,
+    "conflicting_duplicates": [],
+    "out_of_range": []
+   }
+  }
+ ]
+}
